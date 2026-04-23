@@ -1,0 +1,10 @@
+{
+  "botActive": true,
+  "aiMode": true,
+  "antiLink": false,
+  "antiSpam": false,
+  "welcome": false,
+  "goodbye": false,
+  "spam": {},
+  "strike": {}
+}

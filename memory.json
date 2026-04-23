@@ -1,0 +1,44 @@
+{
+  "-1003705499052_8301899280": [
+    {
+      "role": "user",
+      "text": "lagi apa",
+      "ts": 1776881391170
+    },
+    {
+      "role": "bot",
+      "text": "Aku mau jawab yang pas, tapi coba jelasin sedikit lagi ya.",
+      "ts": 1776881393553
+    },
+    {
+      "role": "user",
+      "text": "halo",
+      "ts": 1776885676125
+    },
+    {
+      "role": "bot",
+      "text": "Aku mau jawab yang pas, tapi coba jelasin sedikit lagi ya.",
+      "ts": 1776885680841
+    },
+    {
+      "role": "user",
+      "text": "nama kamu siapa",
+      "ts": 1776885695334
+    },
+    {
+      "role": "bot",
+      "text": "Aku mau jawab yang pas, tapi coba jelasin sedikit lagi ya.",
+      "ts": 1776885697835
+    },
+    {
+      "role": "user",
+      "text": "hi",
+      "ts": 1776902817674
+    },
+    {
+      "role": "bot",
+      "text": "Aku mau jawab yang pas, tapi coba jelasin sedikit lagi ya.",
+      "ts": 1776902821910
+    }
+  ]
+}

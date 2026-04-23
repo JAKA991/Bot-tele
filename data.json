@@ -1,0 +1,23 @@
+{
+  "botActive": false,
+  "strikes": {},
+  "rules": "📜 RULES\n- No spam\n- No link\n- Saling respect",
+  "settings": {
+    "aiMode": true,
+    "antiLink": true,
+    "antiSpam": true,
+    "welcome": true,
+    "goodbye": false,
+    "adminLog": true
+  },
+  "store": [
+    {
+      "nama": "Script Bot Telegram",
+      "harga": "10K"
+    },
+    {
+      "nama": "Setup Bot Grup",
+      "harga": "15K"
+    }
+  ]
+}
